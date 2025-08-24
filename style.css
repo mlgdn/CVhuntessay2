@@ -1,0 +1,33 @@
+:root{
+  --violet:#6d28d9;
+  --bg:#0b0b10;
+  --card:#11121a;
+  --text:#eaeaf2;
+  --muted:#a1a1b3;
+  --border:#242635;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0f1020;color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+a{color:var(--text);text-decoration:none}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#121327,#0f1020)}
+nav a{margin-left:14px;padding:8px 10px;border-radius:10px}
+nav a.active, nav a:hover{background:#1a1b2e}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.container.narrow{max-width:620px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.plan{position:relative}
+.plan.featured{outline:2px solid var(--violet);outline-offset:0;box-shadow:0 0 0 6px rgba(109,40,217,.18)}
+.badge{position:absolute;top:14px;right:14px;background:var(--violet);color:white;padding:4px 8px;border-radius:999px;font-weight:700;font-size:12px}
+ul{margin:0 0 16px 18px}
+.btn{display:inline-block;background:var(--violet);border:1px solid var(--violet);color:white;padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer}
+.btn.outline{background:transparent;color:var(--text)}
+.btn:hover{filter:brightness(1.1)}
+.form input,.form select,.form textarea{width:100%;margin:6px 0 12px;padding:10px;border-radius:10px;border:1px solid var(--border);background:#0f1020;color:var(--text)}
+.muted{color:var(--muted);font-size:14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.cv{min-height:220px;padding:18px;border-radius:12px;border:1px dashed var(--border);background:#0f1020}
+.cv h1{margin:0 0 4px}
+.site-footer{padding:18px 20px;color:var(--muted);border-top:1px solid var(--border)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}

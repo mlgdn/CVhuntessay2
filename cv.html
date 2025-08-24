@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CVHunt – Mon CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Mon CV</h1>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="connexion.html">Déconnexion</a>
+    </nav>
+  </header>
+
+  <main class="container two-col">
+    <section id="editor" class="card">
+      <h2>Éditeur</h2>
+      <label>Prénom</label>
+      <input id="cvFirstName" type="text" placeholder="Alex">
+      <label>Nom</label>
+      <input id="cvLastName" type="text" placeholder="Dupont">
+      <label>Titre</label>
+      <input id="cvTitle" type="text" placeholder="Développeur web">
+      <label>Résumé</label>
+      <textarea id="cvSummary" rows="4" placeholder="Quelques lignes sur vous..."></textarea>
+      <label>Expériences</label>
+      <textarea id="cvExperience" rows="6" placeholder="- Poste, Entreprise, années..."></textarea>
+      <label>Formations</label>
+      <textarea id="cvEducation" rows="4" placeholder="- Diplôme, Établissement, années..."></textarea>
+      <label>Typographie</label>
+      <select id="cvFont">
+        <option value="Inter, system-ui, Arial">Inter (par défaut)</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="'Courier New', monospace">Courier New</option>
+      </select>
+      <div class="actions">
+        <button id="saveCv" class="btn">Sauvegarder</button>
+      </div>
+    </section>
+
+    <section id="preview" class="card">
+      <h2>Aperçu</h2>
+      <div id="cvPreview" class="cv"></div>
+      <div class="actions">
+        <button id="downloadPdf" class="btn">Télécharger PDF</button>
+        <button id="downloadDoc" class="btn outline">Télécharger Word (.doc)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© CVHunt</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
